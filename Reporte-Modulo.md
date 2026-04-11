@@ -1,2 +1,0 @@
-Robots reconfigurables: definición y alcances actuales
-Los robots reconfigurables son sistemas robóticos capaces de modificar su estructura física o funcional para adaptarse a diferentes tareas. Esta reconfiguración puede implicar cambios en:
