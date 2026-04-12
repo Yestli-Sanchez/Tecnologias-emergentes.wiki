@@ -53,7 +53,3 @@ Además, cuentan con modos de operación intuitivos como:
 - Control basado en sensores  
 
 En cuanto a costos, los robots colaborativos industriales suelen encontrarse en un rango aproximado de **25,000 a 70,000 USD**, dependiendo de sus capacidades y configuración.
-
-## Síntesis
-
-En conjunto, los **robots reconfigurables** y los **robots colaborativos** representan soluciones clave para enfrentar los desafíos actuales de la industria, caracterizados por la necesidad de flexibilidad, eficiencia y personalización en los procesos productivos.
