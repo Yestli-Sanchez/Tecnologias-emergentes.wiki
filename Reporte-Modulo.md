@@ -4,7 +4,7 @@ En el contexto actual de la automatización industrial y la **Industria 4.0**, l
 
 ## Robots Reconfigurables
 
-Los **robots reconfigurables** se caracterizan por su capacidad de modificar su estructura física, configuración o herramientas de trabajo para adaptarse a diferentes tareas y entornos. Este tipo de robots amplía considerablemente los alcances de la automatización, permitiendo que un mismo sistema pueda desempeñar múltiples funciones sin necesidad de rediseños completos.
+Los **robots reconfigurables** se caracterizan por su capacidad de modificar su estructura física, configuración o herramientas de trabajo para adaptarse a diferentes tareas y entornos, este tipo de robots amplía considerablemente los alcances de la automatización, permitiendo que un mismo sistema pueda desempeñar múltiples funciones sin necesidad de rediseños completos.
 
 Actualmente, se emplean en:
 
@@ -99,4 +99,7 @@ El control se basa en:
 Desde una perspectiva práctica, el uso del Lite 6 para la generación de imágenes representa un ejemplo claro de cómo los robots industriales pueden adaptarse a tareas no tradicionales, como el dibujo.
 
 Al trabajar con coordenadas y trayectorias definidas, el sistema resulta intuitivo y fácil de implementar, pero también presenta limitaciones, como una calibración adecuada y la precisión del posicionamiento para evitar errores en los trazos.
+
+#Resultados 
+![WhatsApp Image 2026-04-13 at 5 46 51 PM](https://github.com/user-attachments/assets/9faa2e1f-4484-49af-a0a2-c812d2b79a14)
 
