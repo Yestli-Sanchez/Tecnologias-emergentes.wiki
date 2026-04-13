@@ -101,8 +101,10 @@ Desde una perspectiva práctica, el uso del Lite 6 para la generación de imáge
 Al trabajar con coordenadas y trayectorias definidas, el sistema resulta intuitivo y fácil de implementar, pero también presenta limitaciones, como una calibración adecuada y la precisión del posicionamiento para evitar errores en los trazos.
 
 # Resultados 
+## Imagen generada
 ![WhatsApp Image 2026-04-13 at 5 46 51 PM](https://github.com/user-attachments/assets/9faa2e1f-4484-49af-a0a2-c812d2b79a14)
 
+## Codigo empleado
 ```python
 #!/usr/bin/env python3
 # Software License Agreement (BSD License)
