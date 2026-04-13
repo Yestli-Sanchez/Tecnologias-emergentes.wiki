@@ -396,3 +396,5 @@ try:
 finally:
     arm.disconnect()
 ```
+
+## Video de ejecución
