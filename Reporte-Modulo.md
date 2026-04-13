@@ -65,7 +65,7 @@ El control del robot Lite 6 se realiza mediante una interfaz de programación ba
 De acuerdo con el ejemplo analizado, el flujo general de comunicación consiste en:
 
 1. Inicialización de la conexión con el robot  
-2. Configuración de parámetros de movimiento (velocidad, aceleración)  
+2. Configuración de parámetros de movimiento como velocidad y aceleración
 3. Envío de comandos de trayectoria  
 4. Ejecución de movimientos punto a punto  
 
@@ -73,31 +73,30 @@ Este esquema permite un control preciso del robot, necesario para tareas como el
 
 ## Control del robot para generación de imágenes
 
-El control del Lite 6 se basa en la definición de trayectorias que el robot sigue para reproducir patrones sobre una superficie (papel). Estas trayectorias son generadas a partir de coordenadas previamente definidas.
+El control del Lite 6 se basa en la definición de trayectorias que el robot sigue para reproducir patrones sobre una superficie, estas trayectorias son generadas a partir de coordenadas previamente definidas.
 
-En el ejemplo del repositorio, se observa que:
+En el ejemplo del repositorio, podemos ver que:
 
 - Se utilizan movimientos lineales y articulares  
 - El robot sigue secuencias de puntos (x, y, z)  
 - Se controla el contacto con el papel mediante la coordenada Z  
 - Se pueden generar figuras mediante la interpolación de trayectorias  
 
-Este enfoque permite transformar información digital (coordenadas) en trazos físicos.
+Este enfoque permite transformar coordenadas en trazos físicos.
 
-Herramienta empleada
+## Herramienta empleada
 
-Para la generación de imágenes, el robot utiliza un efector final sencillo, como un marcador o pluma, el cual permite realizar trazos sobre papel.
+Para la generación de imágenes, el robot utiliza un marcador el cual permite realizar trazos sobre papel.
 
-El control del efector final se basa en:
+El control se basa en:
 
-- Subir/bajar el marcador (control en eje Z)  
+- Subir y bajar el marcador 
 - Mantener presión constante sobre la superficie  
 - Seguir trayectorias continuas  
 
 ## Comentarios personales
 
-Desde una perspectiva práctica, el uso del Lite 6 para la generación de imágenes representa un ejemplo claro de cómo los robots industriales pueden adaptarse a tareas no tradicionales, como el dibujo o la escritura.
+Desde una perspectiva práctica, el uso del Lite 6 para la generación de imágenes representa un ejemplo claro de cómo los robots industriales pueden adaptarse a tareas no tradicionales, como el dibujo.
 
-Un aspecto relevante es la simplicidad del control: al trabajar con coordenadas y trayectorias definidas, el sistema resulta intuitivo y fácil de implementar. Sin embargo, también presenta limitaciones, como la dependencia de una calibración adecuada y la precisión del posicionamiento para evitar errores en los trazos.
+Al trabajar con coordenadas y trayectorias definidas, el sistema resulta intuitivo y fácil de implementar, pero también presenta limitaciones, como una calibración adecuada y la precisión del posicionamiento para evitar errores en los trazos.
 
-Además, este tipo de aplicaciones demuestra el potencial de los robots colaborativos en áreas creativas y educativas, más allá de los procesos industriales convencionales.
