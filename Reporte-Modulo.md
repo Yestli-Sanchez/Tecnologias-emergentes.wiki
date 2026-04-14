@@ -401,7 +401,7 @@ finally:
 
 [![Video del experimento](https://img.youtube.com/vi/gEpx69JTDCo/0.jpg)](https://youtu.be/gEpx69JTDCo)
 
-## Conclusión
+# Conclusión
 
 A partir del desarrollo del experimento, se logró comprender el funcionamiento de la API empleada para el control del robot Lite 6 mediante la librería de Python, esta API permite establecer una comunicación directa con el manipulador a través de comandos estructurados, facilitando la ejecución de movimientos y la configuración de parámetros.
 
