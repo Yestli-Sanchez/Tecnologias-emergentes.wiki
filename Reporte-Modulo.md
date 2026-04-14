@@ -399,6 +399,6 @@ finally:
 
 ## Video de ejecución
 
-[![Ver video](https://img.youtube.com/vi/ID_DEL_VIDEO/0.jpg)](https://youtu.be/gEpx69JTDCo?v=ID_DEL_VIDEO)
+[![Video del experimento](https://img.youtube.com/vi/gEpx69JTDCo/0.jpg)](https://youtu.be/gEpx69JTDCo)
 
 ##Conclusión
