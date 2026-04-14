@@ -401,4 +401,12 @@ finally:
 
 [![Video del experimento](https://img.youtube.com/vi/gEpx69JTDCo/0.jpg)](https://youtu.be/gEpx69JTDCo)
 
-##Conclusión
+## Conclusión
+
+A partir del desarrollo del experimento, se logró comprender el funcionamiento de la API empleada para el control del robot Lite 6 mediante la librería de Python, esta API permite establecer una comunicación directa con el manipulador a través de comandos estructurados, facilitando la ejecución de movimientos y la configuración de parámetros.
+
+El uso de funciones como el posicionamiento cartesiano y los movimientos articulares muestran que el control del robot se basa en la definición de trayectorias y en la manipulación precisa de coordenadas, esto permite traducir instrucciones digitales en acciones físicas, como la generación de trazos sobre papel.
+
+Sin embargo, también se identificó que el correcto funcionamiento del sistema depende en gran medida de una adecuada configuración inicial, así como de la calibración del entorno de trabajo, cometer errores en estos aspectos pueden afectar la precisión de los movimientos y la calidad de los resultados obtenidos.
+
+Por otra parte, el uso de **gemelos digitales** representa una herramienta fundamental para el desarrollo y validación de este tipo de aplicaciones. Un gemelo digital permite replicar virtualmente el comportamiento del robot y su entorno, lo que posibilita realizar simulaciones del proceso de ensamblaje o de generación de trayectorias antes de su ejecución real. 
