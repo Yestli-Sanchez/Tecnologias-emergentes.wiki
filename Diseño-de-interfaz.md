@@ -1,4 +1,7 @@
 # Diseño de la interfaz
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/59832fa2-0016-475d-adcb-f56238d5ca43" width="800">
+</p>
 
 # Código de la interfaz
 ```python
