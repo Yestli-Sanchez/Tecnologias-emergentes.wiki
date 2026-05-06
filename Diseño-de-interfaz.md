@@ -507,7 +507,6 @@ if __name__ == '__main__':
 # Funciones que dan servicio a cada petición de la interfaz 
 
 ## 1. Manipulación del robot en espacio tridimensional
-
 El control del robot se realiza mediante movimientos incrementales (jog) y posicionamiento por coordenadas.
 
 **Funciones principales:**
@@ -517,6 +516,7 @@ El control del robot se realiza mediante movimientos incrementales (jog) y posic
 - `launch_worker(task, p)`: Ejecuta los movimientos en un hilo independiente para evitar bloqueos en la interfaz.
 
 ## 2. Dibujo de figuras geométricas
+El sistema permite dibujar un triángulo, cuadrado y círculo sobre una superficie.
 
 **Funciones principales:**
 - `draw_manual(shape)`: Define la figura a dibujar y sus parámetros.
@@ -525,6 +525,7 @@ El control del robot se realiza mediante movimientos incrementales (jog) y posic
 - `move_robot()`: Realiza los movimientos físicos del robot durante el trazado.
 
 ## 3. Ejecución de trayectorias mediante código G
+El sistema permite cargar y ejecutar trayectorias definidas en archivos G-code.
 
 **Funciones principales:**
 - `load_gcode()`: Carga el archivo de código G desde el sistema.
@@ -532,6 +533,7 @@ El control del robot se realiza mediante movimientos incrementales (jog) y posic
 - `execute_gcode()`: Interpreta el código G y ejecuta los movimientos del robot.
 
 ## 4. Reconocimiento de figuras mediante visión artificial
+El sistema detecta figuras geométricas mediante cámara y posiciona el robot automáticamente.
 
 **Funciones principales:**
 - `CameraThread`: Hilo encargado de capturar y procesar video en tiempo real.
