@@ -11,6 +11,12 @@ La figura muestra la interfaz gráfica donde se permite seleccionar figuras geom
   <img src="https://github.com/user-attachments/assets/59832fa2-0016-475d-adcb-f56238d5ca43" width="800">
 </p>
 
+## 3. Cámara 
+La figura muestra el módulo de visión por cámara del sistema, el cual permite capturar video en tiempo real y detectar figuras geométricas como triángulos, cuadrados y círculos mediante técnicas de procesamiento de imagen. Además, posibilita que el robot se posicione automáticamente sobre las figuras detectadas, configurando parámetros como altura y velocidad, así como visualizar el progreso y registro de la detección.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2aba0a5c-3feb-4551-992a-6587415653f7" with="800">
+</p>
+
 # Código de la interfaz
 ```python
 import sys, os, re, math, time
