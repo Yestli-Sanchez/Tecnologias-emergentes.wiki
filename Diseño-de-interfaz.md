@@ -4,6 +4,7 @@ La figura muestra el módulo de control manual el cual permite realizar movimien
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f9f711fe-4a73-4ce6-bc00-d1ad9fde2685" width="800">
 </p>
+
 ## 2. Seleccionar figura
 La figura muestra la interfaz gráfica donde se permite seleccionar figuras geométricas (triángulo, cuadrado y círculo), definir parámetros como posición, altura y velocidad, y visualizar el estado y progreso del trazado. Además, incluye opciones de conexión al robot y control general del sistema.
 <p align="center">
