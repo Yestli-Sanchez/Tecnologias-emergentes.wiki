@@ -504,3 +504,38 @@ if __name__ == '__main__':
     win.show()
     sys.exit(app.exec_())
 ```
+# Funciones que dan servicio a cada petición de la interfaz 
+
+## 1. Manipulación del robot en espacio tridimensional
+
+El control del robot se realiza mediante movimientos incrementales (jog) y posicionamiento por coordenadas.
+
+**Funciones principales:**
+- `jog(axis, side)`: Permite mover el robot en los ejes X y Y de forma incremental mediante botones.
+- `manual_move()`: Ejecuta movimientos directos a coordenadas específicas (X, Y, Z).
+- `move_robot(x, y, z, speed)`: Función central que envía comandos al robot y gestiona errores.
+- `launch_worker(task, p)`: Ejecuta los movimientos en un hilo independiente para evitar bloqueos en la interfaz.
+
+## 2. Dibujo de figuras geométricas
+
+**Funciones principales:**
+- `draw_manual(shape)`: Define la figura a dibujar y sus parámetros.
+- `execute_shape_drawing()`: Ejecuta el trazado de la figura punto por punto.
+- `generate_points(shape, ox, oy, size)`: Genera las coordenadas necesarias para cada figura.
+- `move_robot()`: Realiza los movimientos físicos del robot durante el trazado.
+
+## 3. Ejecución de trayectorias mediante código G
+
+**Funciones principales:**
+- `load_gcode()`: Carga el archivo de código G desde el sistema.
+- `run_gcode()`: Filtra las instrucciones relevantes (G0 y G1).
+- `execute_gcode()`: Interpreta el código G y ejecuta los movimientos del robot.
+
+## 4. Reconocimiento de figuras mediante visión artificial
+
+**Funciones principales:**
+- `CameraThread`: Hilo encargado de capturar y procesar video en tiempo real.
+- `run()` (CameraThread): Procesa la imagen y detecta figuras usando OpenCV.
+- `on_detect(d)`: Recibe y muestra las coordenadas de las figuras detectadas.
+- `trace_vision(shape)`: Convierte coordenadas de la cámara a coordenadas del robot.
+- `execute_shape_drawing()`: Permite que el robot actúe sobre la figura detectada.
