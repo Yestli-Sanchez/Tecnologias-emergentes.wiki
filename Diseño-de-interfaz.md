@@ -17,7 +17,7 @@ La figura muestra el módulo de visión por cámara del sistema, el cual permite
   <img src="https://github.com/user-attachments/assets/2aba0a5c-3feb-4551-992a-6587415653f7" with="800">
 </p>
 
-## G-code / NGC
+## 4. G-code / NGC
 La figura muestra el panel de control para la carga y ejecución de archivos G-code o NGC. Permite ajustar parámetros de escala, desplazamientos (offsets) en X e Y, y la altura de contacto en Z. Además, incluye herramientas para el análisis previo de la trayectoria, monitoreo del progreso en tiempo real y gestión de la conexión remota mediante IP.
 <p align="center">
   <img 
