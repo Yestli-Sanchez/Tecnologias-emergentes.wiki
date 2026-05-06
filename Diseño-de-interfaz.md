@@ -541,3 +541,5 @@ El sistema detecta figuras geométricas mediante cámara y posiciona el robot au
 - `on_detect(d)`: Recibe y muestra las coordenadas de las figuras detectadas.
 - `trace_vision(shape)`: Convierte coordenadas de la cámara a coordenadas del robot.
 - `execute_shape_drawing()`: Permite que el robot actúe sobre la figura detectada.
+
+# Video demostrativo
