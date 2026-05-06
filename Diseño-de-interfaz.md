@@ -1,4 +1,10 @@
 # Diseño de la interfaz
+La figura muestra el módulo de control manual el cual permite realizar movimientos incrementales en los ejes X, Y y Z mediante controles tipo jog, así como posicionar el robot directamente introduciendo coordenadas específicas. Además, incluye la configuración de orientación (roll, pitch, yaw), ajuste de velocidad y visualización de la posición actual del robot.
+<p align="center">
+  <img width="1300" height="816" alt="image" src="https://github.com/user-attachments/assets/f9f711fe-4a73-4ce6-bc00-d1ad9fde2685" />
+>
+</p>
+La figura muestra la interfaz gráfica donde se permite seleccionar figuras geométricas (triángulo, cuadrado y círculo), definir parámetros como posición, altura y velocidad, y visualizar el estado y progreso del trazado. Además, incluye opciones de conexión al robot y control general del sistema.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/59832fa2-0016-475d-adcb-f56238d5ca43" width="800">
 </p>
