@@ -543,3 +543,4 @@ El sistema detecta figuras geométricas mediante cámara y posiciona el robot au
 - `execute_shape_drawing()`: Permite que el robot actúe sobre la figura detectada.
 
 # Video demostrativo
+[![Video del experimento](https://img.youtube.com/vi/fKMg60pBDbQ/maxresdefault.jpg)](https://youtu.be/fKMg60pBDbQ)
