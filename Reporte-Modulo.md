@@ -401,10 +401,11 @@ finally:
 
 [![Video del experimento](https://img.youtube.com/vi/gEpx69JTDCo/0.jpg)](https://youtu.be/gEpx69JTDCo)
 ### Negro
-[![Video del experimento](https://img.youtube.com/vi/gEpx69JTDCo/0.jpg)](https://youtube.com/shorts/RUvikn9Elaw?feature=share)
+[![Video del experimento](https://img.youtube.com/vi/RUvikn9Elaw/0.jpg)](https://youtu.be/RUvikn9Elaw)
 ### Azul
-
+[![Video del experimento](https://img.youtube.com/vi/R06mC2llcWI/0.jpg)](https://youtu.be/R06mC2llcWI)
 ### Rojo
+[![Video del experimento](https://img.youtube.com/vi/MlYhe0bAodk/0.jpg)](https://youtu.be/MlYhe0bAodk)
 
 # Conclusión
 
