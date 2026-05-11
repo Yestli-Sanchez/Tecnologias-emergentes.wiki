@@ -400,6 +400,11 @@ finally:
 ## Video de ejecución
 
 [![Video del experimento](https://img.youtube.com/vi/gEpx69JTDCo/0.jpg)](https://youtu.be/gEpx69JTDCo)
+### Negro
+[![Video del experimento](https://img.youtube.com/vi/gEpx69JTDCo/0.jpg)](https://youtube.com/shorts/RUvikn9Elaw)
+### Azul
+
+### Rojo
 
 # Conclusión
 
